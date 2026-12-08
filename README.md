@@ -4,11 +4,11 @@
 
 ![CI](https://github.com/ZJY-HSBL/SRCF-Repro/actions/workflows/ci-release.yml/badge.svg) [Releases](https://github.com/ZJY-HSBL/SRCF-Repro/releases) · [Replication protocol / 复现规范](docs/REPLICATION.md)
 
-## 研究背景 · Research overview
+## 论文与方法 · Reference
 
-本项目复现乔雨（2018）硕士论文《面向冷启动问题的推荐算法研究》第四章的 **SR-CF**（融合用户相似度与评分信息的协同过滤算法）。它结合用户基本属性 `D`、种子项目评分 `S` 和历史评分 `R`，以增强新用户的邻居发现能力。**这是论文复现工程，不声称算法原创。**
+本项目复现乔雨（2018）硕士论文《面向冷启动问题的推荐算法研究》第四章的 **SR-CF**（融合用户相似度与评分信息的协同过滤算法）。它结合用户基本属性 `D`、种子项目评分 `S` 和历史评分 `R`，以增强新用户的邻居发现能力。
 
-This repository implements the chapter-4 **Similarity and Rating-based Collaborative Filtering (SR-CF)** approach in Qiao Yu's 2018 master's thesis. It combines demographic similarity (`D`), seed-item similarity (`S`), and historical-rating similarity (`R`) for sparse / new-user recommendation. **The SR-CF method originates in the cited thesis; this repo does not claim its invention.**
+This repository implements the chapter-4 **Similarity and Rating-based Collaborative Filtering (SR-CF)** approach in Qiao Yu's 2018 master's thesis. It combines demographic similarity (`D`), seed-item similarity (`S`), and historical-rating similarity (`R`) for sparse / new-user recommendation. 
 
 ![SR-CF workflow, source chapter 4](artifacts/figures/srcf_flow.svg)
 
@@ -81,7 +81,7 @@ $$
 
 Full raw rows: [`benchmark.csv`](artifacts/demo/benchmark.csv) · [`benchmark.json`](artifacts/demo/benchmark.json). Coverage data transcribed verbatim: [`paper_coverage.csv`](artifacts/paper_coverage.csv).
 
-## MovieLens-100K 真正实测 · Real-data evaluation
+## MovieLens-100K 实验 · Evaluation
 
 真实数据已在 GitHub Actions 环境中运行，含常规留出集和固定测试项目的 0/1/3/5/10 条历史行为冷启动实验。详见 [真实数据实验报告 / real-data results](docs/REAL_RESULTS.md)。**Independent real-data results, not exact numerical replication of the thesis.**
 
